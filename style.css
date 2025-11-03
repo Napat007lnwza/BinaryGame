@@ -1,0 +1,32 @@
+/* Reset & layout */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Arial, sans-serif; background: #f4f4f9; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; text-align: center; }
+
+/* Sections */
+section { display: none; width: 90%; max-width: 500px; margin: auto; }
+section.active { display: block; }
+
+/* Loader */
+.loader { border: 10px solid #f3f3f3; border-top: 10px solid #3498db; border-radius: 50%; width: 80px; height: 80px; margin: 50px auto; animation: spin 1s linear infinite; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+
+/* Inputs & Buttons */
+input[type="text"] { padding: 10px; width: 80%; max-width: 300px; font-size: 1.2rem; border-radius: 8px; border: 1px solid #ccc; text-align: center; margin-top: 10px; }
+button, .answer-btn { padding: 12px 20px; font-size: 1.1rem; border-radius: 8px; cursor: pointer; margin: 10px 0; width: 80%; max-width: 250px; }
+#start-btn { background-color: #27ae60; color: white; } 
+#start-btn:hover { background-color: #219150; }
+#play-again-btn { background-color: #f39c12; color: white; } 
+#play-again-btn:hover { background-color: #e67e22; transform: scale(1.05); }
+.answer-btn { background-color: #3498db; color: white; border: none; } 
+.answer-btn:hover { background-color: #2980b9; }
+
+/* Text */
+#question { font-size: 1.5rem; margin: 20px 0; }
+#score, #final-score { font-size: 1.3rem; font-weight: bold; }
+ul { text-align: left; padding-left: 20px; margin-top: 10px; }
+
+/* Responsive */
+@media (max-width: 400px) {
+  #question { font-size: 1.2rem; }
+  .answer-btn, button { font-size: 1rem; padding: 10px 15px; }
+}
